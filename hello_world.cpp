@@ -1,4 +1,4 @@
-using namespace std;
+gusing namespace std;
 
 int main() {
     cout << "Hello, AI Course!" << endl;
